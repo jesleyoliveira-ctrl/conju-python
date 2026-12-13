@@ -1,0 +1,54 @@
+# **Tarefa (L.) — Componentes da demanda**
+# Restou apenas este log de saída (o código não foi versionado): variações acumulada no ano e de 12 meses do PIB a preços de mercado.
+# **Ajuste**: os componentes da demanda (consumo das famílias e público, FBCF, variação de estoques, exportações e importações) já vêm na consulta da tabela 1846 usada pelo loader, na aba trimestral do G1.
+
+--- Análise para PIB a preços de mercado (Comparado ao Final do Ano Anterior) ---
+Valor em 1º trimestre 2025: R$ 3,024,723.00 milhões
+Valor em 4º trimestre 2024 (Dezembro anterior): R$ 3,063,723.00 milhões
+Variação acumulada no ano: -1.27%
+--- Análise para PIB a preços de mercado (Comparado ao Final do Ano Anterior) ---
+Valor em 2º trimestre 2025: R$ 3,200,345.00 milhões
+Valor em 4º trimestre 2024 (Dezembro anterior): R$ 3,063,723.00 milhões
+Variação acumulada no ano: +4.46%
+--- Análise para PIB a preços de mercado ---
+Valor em 3º trimestre 2025: R$ 3,235,708.00 milhões
+Valor em 3º trimestre 2024 (12 meses antes): R$ 3,015,936.00 milhões
+Variação de 12 meses: +7.29%
+--- Análise para PIB a preços de mercado (Comparado ao Final do Ano Anterior) ---
+Valor em 3º trimestre 2025: R$ 3,235,708.00 milhões
+Valor em 4º trimestre 2024 (Dezembro anterior): R$ 3,063,723.00 milhões
+Variação acumulada no ano: +5.61%
+--- Análise para PIB a preços de mercado ---
+Valor em 4º trimestre 2025: R$ 3,277,790.00 milhões
+Valor em 4º trimestre 2024 (12 meses antes): R$ 3,063,723.00 milhões
+Variação de 12 meses: +6.99%
+--- Análise para PIB a preços de mercado (Comparado ao Final do Ano Anterior) ---
+Valor em 4º trimestre 2025: R$ 3,277,790.00 milhões
+Valor em 4º trimestre 2024 (Dezembro anterior): R$ 3,063,723.00 milhões
+Variação acumulada no ano: +6.99%
+--- Análise para PIB a preços de mercado ---
+Valor em 1º trimestre 2026: R$ 3,250,979.00 milhões
+Valor em 1º trimestre 2025 (12 meses antes): R$ 3,024,723.00 milhões
+Variação de 12 meses: +7.48%
+--- Análise para PIB a preços de mercado (Comparado ao Final do Ano Anterior) ---
+Valor em 1º trimestre 2026: R$ 3,250,979.00 milhões
+Valor em 4º trimestre 2025 (Dezembro anterior): R$ 3,277,790.00 milhões
+Variação acumulada no ano: -0.82%
+--- Análise para PIB a preços de mercado ---
+Valor em 2º trimestre 2026: R$ 3,425,728.00 milhões
+Valor em 2º trimestre 2025 (12 meses antes): R$ 3,200,345.00 milhões
+Variação de 12 meses: +7.04%
+--- Análise para PIB a preços de mercado (Comparado ao Final do Ano Anterior) ---
+Valor em 2º trimestre 2026: R$ 3,425,728.00 milhões
+Valor em 4º trimestre 2025 (Dezembro anterior): R$ 3,277,790.00 milhões
+Variação acumulada no ano: +4.51%
+Componente	Var_Anual_PIB_%	Var_Acum_Ano_PIB_%
+Trimestre		
+3º trimestre 2024	NaN	NaN
+4º trimestre 2024	NaN	NaN
+1º trimestre 2025	NaN	-1.272961
+2º trimestre 2025	NaN	4.459346
+3º trimestre 2025	7.287025	5.613595
+4º trimestre 2025	6.987153	6.987153
+1º trimestre 2026	7.480222	-0.817960
+2º trimestre 2026	7.042459	4.513346

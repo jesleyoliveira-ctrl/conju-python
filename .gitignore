@@ -1,0 +1,20 @@
+# Ambiente
+.venv/
+__pycache__/
+*.pyc
+
+# Cache de dados baixados das APIs (regenerável com `python -m conju baixar`)
+cache/
+
+# Saídas locais
+*.xlsx
+*.csv
+!cache/.gitkeep
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE / sistema
+.idea/
+.vscode/
+.DS_Store
