@@ -248,6 +248,8 @@ grupos/                    arquivos-fonte dos alunos, uma pasta por grupo
                            documentação em cada arquivo
 cache/                     CSVs das TABELAS BASE (não versionado)
 app.py                     dashboard Streamlit (aba por grupo)
+PAINEL.md                  guia para iniciantes: composição do painel,
+                           como o Streamlit funciona e passeio pelo app.py
 testes/                    testes do pytest (transformações e fluxo)
 ```
 
