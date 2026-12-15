@@ -6,6 +6,10 @@ __pycache__/
 # Cache de dados baixados das APIs (regenerável com `python -m conju baixar`)
 cache/
 
+# Referência local de formato (Boletim 11/2014 do GECEBR), fora do controle
+# de versão junto com o cache
+cache/Boletim11-Web.pdf
+
 # Saídas locais
 *.xlsx
 *.csv
