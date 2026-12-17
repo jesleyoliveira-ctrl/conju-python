@@ -68,6 +68,11 @@ def grafico_pizza(base: pd.DataFrame, titulo: str, ultima_data=None) -> go.Figur
     if ultima_data is not None:
         df = df[df["periodo"] <= pd.Timestamp(ultima_data)]
     df = df.sort_values("periodo").groupby("indicador", as_index=False).last()
+
+    # Evita duplicar totais e subtotais no gráfico de crédito (mostra só PF vs PJ)
+    if {"PF - Total", "PJ - Total"}.issubset(set(df["indicador"])):
+        df = df[df["indicador"].isin(["PF - Total", "PJ - Total"])]
+
     figura = px.pie(
         df,
         names="indicador",
@@ -83,7 +88,6 @@ def grafico_pizza(base: pd.DataFrame, titulo: str, ultima_data=None) -> go.Figur
     )
     figura.update_layout(**_LAYOUT_BASE)
     return figura
-
 
 def grafico_barras(base: pd.DataFrame, titulo: str) -> go.Figure:
     """Barras por indicador (últimas observações), com negativos em vermelho."""
